@@ -6,6 +6,12 @@ cuadrada o circular, tamano de ojo o maximo), colores y marco decorativo
 opcional (cuadrado, redondeado, con texto inferior o con texto perimetral
 en las cuatro caras).
 
+usage: qrcode_final.py [-h] [--url URL] [--salida SALIDA] [--logo LOGO] [--forma-logo {cuadrado,circulo}]
+                       [--color COLOR] [--fondo FONDO] [--modulos {cuadrado,continuo,puntos}]
+                       [--ojos {cuadrado,circulo,leaf}] [--marco {cuadrado,redondeado,texto,perimetral}]
+                       [--box-size BOX_SIZE] [--border BORDER] [--logo-max {0,1}] [--texto-marco TEXTO_MARCO]
+                       [--tamano-texto TAMANO_TEXTO]
+
 Uso desde la terminal:
     uv run python src/qrcode_final.py
     uv run python src/qrcode_final.py --ojos leaf --modulos puntos --marco texto
@@ -566,7 +572,7 @@ def main() -> None:
         # url="http://praderalosrios.ciren.cl/",  # args.url,
         url="https://teams.microsoft.com/l/message/48:notes/1783527087500?context=%7B%22contextType%22%3A%22chat%22%2C%22oid%22%3A%228%3Aorgid%3Afd6506cd-f21f-44cb-b423-d0ddc7e41677%22%7D",
         ruta_salida=args.salida,
-        logo="glyph/ciren.png",  # logo,
+        logo="logo/ML.png",  # logo,
         forma_logo="circulo",  # args.forma_logo,
         color="#000000",  # args.color,
         fondo="#FFFFFF",  # args.fondo,
